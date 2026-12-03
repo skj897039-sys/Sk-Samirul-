@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUXE BEAUTY STUDIO – Kolkata</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600&display=swap">
+<style>
+:root{--bg:#fbf8f3;--bg2:#f2ece1;--card:#fff;--ink:#16130e;--mute:#6a6254;--gold:#c9a45c;--goldtx:#8a6820;--line:#e4d9c3;--ok:#2f7d4f;--warn:#b5671a;--blue:#2d5f9a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c0b09;--bg2:#15130f;--card:#1b1812;--ink:#f4ecda;--mute:#a79e8b;--goldtx:#d9b872;--line:#2f2a20;--ok:#6cc690;--warn:#e8a65a;--blue:#7fb0ea}}
+:root[data-theme="dark"]{--bg:#0c0b09;--bg2:#15130f;--card:#1b1812;--ink:#f4ecda;--mute:#a79e8b;--goldtx:#d9b872;--line:#2f2a20;--ok:#6cc690;--warn:#e8a65a;--blue:#7fb0ea}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Manrope,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(2rem,6vw,3rem);font-weight:600}h3{font-size:1.5rem;font-weight:600}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section.s{padding:68px 0}.alt{background:var(--bg2)}
+.lead{color:var(--mute);max-width:56ch}
+.btn{display:inline-block;border:1px solid var(--gold);background:var(--gold);color:#16130e;padding:13px 26px;font:600 .95rem Manrope,sans-serif;letter-spacing:.02em;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s;border-radius:2px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(201,164,92,.35)}.btn:active{transform:none}
+.btn.ghost{background:transparent;color:inherit}.btn.sm{padding:9px 18px}.btn.red{background:transparent;border-color:#b3412f;color:#b3412f}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font:700 1.35rem "Cormorant Garamond",serif;text-decoration:none;letter-spacing:.14em}.logo span{color:var(--goldtx);font-weight:500}
+#mb{display:none;background:none;border:1px solid var(--line);color:inherit;font-size:1.3rem;padding:4px 12px;cursor:pointer}
+nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;font-weight:500;font-size:.93rem;color:var(--mute)}nav a.on,nav a:hover{color:var(--goldtx)}nav a.btn{color:#16130e}
+@media(max-width:760px){#mb{display:block}nav{position:absolute;left:0;right:0;top:62px;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 18px;border-bottom:1px solid var(--line);display:none}nav.open{display:flex}nav a{padding:12px 0}nav a.btn{text-align:center;margin-top:8px}}
+.hero{background:#0b0a08;color:#f4ecda;position:relative;overflow:hidden;padding:96px 0 88px}
+.hero::before{content:"";position:absolute;width:560px;height:560px;right:-180px;top:-120px;border-radius:50%;border:1px solid rgba(217,184,114,.5);box-shadow:0 0 0 38px rgba(217,184,114,.06),0 0 0 90px rgba(217,184,114,.04),inset 0 0 120px rgba(217,184,114,.18);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.hero .wrap{position:relative}.hero h1{font-size:clamp(2.8rem,10vw,5.6rem);font-weight:600;max-width:12ch;margin-bottom:.35em;animation:up 1s .1s both}
+.hero p{max-width:46ch;color:#cfc4ac;animation:up 1s .35s both}.hero .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;animation:up 1s .6s both}
+.hero .ghost{color:#f4ecda;border-color:rgba(217,184,114,.6)}.hero small{display:block;margin-bottom:18px;color:#d9b872;animation:up 1s both}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;border-top:3px solid var(--gold)}
+.card p{color:var(--mute);margin:0 0 16px;flex:1;font-size:.95rem}.meta{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px;font-size:.88rem;color:var(--mute)}
+.meta b{font:600 1.7rem "Cormorant Garamond",serif;color:var(--goldtx)}
+.about{display:grid;gap:36px;grid-template-columns:1fr;align-items:center}@media(min-width:800px){.about{grid-template-columns:1fr 1fr}}
+.art{aspect-ratio:4/3;background:radial-gradient(circle at 30% 30%,#e5c987,transparent 55%),linear-gradient(135deg,#1a1610,#0b0a08);display:grid;place-items:center;font:600 5rem "Cormorant Garamond",serif;color:#f4ecda;letter-spacing:.1em;border:1px solid var(--line)}
+.why div{padding:6px 0 6px 18px;border-left:2px solid var(--gold)}.why h3{font-size:1.25rem;margin-bottom:.2em}.why p{margin:0;color:var(--mute);font-size:.93rem}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);padding:24px}blockquote p{font:italic 500 1.2rem/1.45 "Cormorant Garamond",serif;margin:0 0 14px}blockquote cite{font-style:normal;color:var(--goldtx);font-size:.9rem;font-weight:600}
+.contact{display:grid;gap:28px;grid-template-columns:1fr}@media(min-width:800px){.contact{grid-template-columns:1fr 1fr}}
+.contact p{margin:.3em 0}.map{min-height:240px;border:1px dashed var(--gold);display:grid;place-items:center;text-align:center;color:var(--mute);padding:20px;background:repeating-linear-gradient(45deg,transparent 0 14px,rgba(201,164,92,.08) 14px 15px)}
+.soc{display:flex;gap:10px;margin-top:16px}.soc a{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;border-radius:50%;color:var(--goldtx);transition:background .2s}.soc a:hover{background:var(--gold);color:#16130e}.soc svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+footer{background:#0b0a08;color:#a79e8b;text-align:center;padding:32px 20px;font-size:.88rem}
+.pg{padding:48px 0 70px}.pg .lead{margin-bottom:30px}
+form{display:grid;gap:16px;max-width:620px}label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);padding:12px 14px;border-radius:2px;width:100%}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.err{background:rgba(179,65,47,.1);border-left:3px solid #b3412f;padding:10px 14px;font-size:.92rem}.err ul{margin:0;padding-left:18px}
+.ok{max-width:620px;background:var(--card);border:1px solid var(--gold);padding:30px}.ok .id{font:700 2rem "Cormorant Garamond",serif;color:var(--goldtx);letter-spacing:.08em}
+.ok dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:18px 0}.ok dt{color:var(--mute)}.ok dd{margin:0;font-weight:500}
+.note{background:rgba(201,164,92,.14);border-left:3px solid var(--gold);padding:10px 14px;font-size:.9rem;margin-bottom:22px;max-width:620px}
+.stats{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);margin:22px 0}@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);padding:14px;text-align:left;cursor:pointer;font:inherit;color:inherit}.stat.on{border-color:var(--gold);box-shadow:inset 0 -3px var(--gold)}.stat b{display:block;font:700 2rem "Cormorant Garamond",serif}.stat span{font-size:.85rem;color:var(--mute)}
+.bk{background:var(--card);border:1px solid var(--line);padding:18px;margin-bottom:12px;display:grid;gap:10px;grid-template-columns:1fr}@media(min-width:760px){.bk{grid-template-columns:1.4fr 1fr auto}}
+.bk h4{margin:0;font-size:1.05rem}.bk small{color:var(--mute);display:block}.bk .id{font-weight:700;color:var(--goldtx);letter-spacing:.06em}
+.bk .act{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.bk select{width:auto}.pill{display:inline-block;font-size:.78rem;font-weight:600;padding:2px 10px;border-radius:20px;border:1px solid}
+.Pending{color:var(--warn)}.Confirmed{color:var(--blue)}.Completed{color:var(--ok)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#home">LUXE <span>BEAUTY STUDIO</span></a>
+<button id="mb" aria-label="Open menu">☰</button>
+<nav id="nv"><a href="#home">Home</a><a href="#services">Services</a><a href="#home" data-go="contact">Contact</a><a href="#admin">Admin</a><a class="btn sm" href="#booking">Book Now</a></nav>
+</div></header>
+<main>
+<div id="v-home">
+<section class="hero"><div class="wrap">
+<small>Unisex beauty salon in Kolkata</small>
+<h1>Discover Your Beauty, Redefine Your Style.</h1>
+<p>Expert stylists, calming rooms and premium products. Walk in as you are, leave feeling like the best version of yourself.</p>
+<div class="row"><a class="btn" href="#booking">Book Appointment</a><a class="btn ghost" href="#services">View Services</a></div>
+</div></section>
+<section class="s"><div class="wrap about">
+<div><h2>A quiet place to look and feel your best</h2><p class="lead">LUXE Beauty Studio is a fictional salon created for this demo. Our team blends precise technique with a relaxed, personal approach for hair, skin, bridal and nail care, for women and men alike.</p><p class="lead">From a quick trim to a full bridal morning, every visit begins with a short consultation so the result suits you.</p></div>
+<div class="art" role="img" aria-label="LUXE Beauty Studio monogram">LB</div>
+</div></section>
+<section class="s alt"><div class="wrap"><h2>Featured services</h2><div class="grid" id="feat"></div><p style="margin-top:26px"><a class="btn ghost" href="#services">See all services</a></p></div></section>
+<section class="s"><div class="wrap"><h2>Why choose us</h2><div class="grid why">
+<div><h3>Trained stylists</h3><p>Every stylist completes ongoing training in current cuts, colour and skin care.</p></div>
+<div><h3>Premium products</h3><p>Salon-grade colour, treatments and skincare chosen for Kolkata’s humid climate.</p></div>
+<div><h3>Hygiene first</h3><p>Sterilised tools and fresh towels for every guest, every time.</p></div>
+<div><h3>Clear pricing</h3><p>Prices are listed up front, so there are no surprises at the counter.</p></div>
+</div></div></section>
+<section class="s alt"><div class="wrap"><h2>What our guests say</h2><div class="grid">
+<blockquote><p>“My bridal look lasted from the morning rituals to the late-night reception. Calm team, flawless finish.”</p><cite>Ananya S., Salt Lake</cite></blockquote>
+<blockquote><p>“Best haircut I have had in years. They listened first and then cut. Booking online took a minute.”</p><cite>Rohan M., Ballygunge</cite></blockquote>
+<blockquote><p>“The hair spa fixed my monsoon frizz. I left relaxed and my hair felt new.”</p><cite>Priya D., New Alipore</cite></blockquote>
+</div></div></section>
+<section class="s" id="contact"><div class="wrap contact">
+<div><h2>Visit us</h2>
+<p><b>Address:</b> 12/3 Example Lane, Park Street area, Kolkata 700016, West Bengal (fictional)</p>
+<p><b>Phone:</b> +91 00000 00000 (placeholder)</p>
+<p><b>Email:</b> hello@example.com (placeholder)</p>
+<p><b>Hours:</b> Daily, 10:00 AM to 8:00 PM</p>
+<p style="margin-top:18px"><a class="btn" href="https://wa.me/910000000000" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+<div class="soc">
+<a href="#home" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></a>
+<a href="#home" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+<a href="#home" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a></div></div>
+<div class="map"><div><b>Google Maps placeholder</b><br>Paste your map embed here when you go live.</div></div>
+</div></section>
+</div>
+
+<div id="v-services" hidden><div class="wrap pg"><h2>Our services</h2><p class="lead">Transparent prices in Indian rupees. Durations are approximate.</p><div class="grid" id="all"></div></div></div>
+
+<div id="v-booking" hidden><div class="wrap pg"><h2>Book an appointment</h2>
+<p class="note">Demo only: bookings are saved in this browser’s localStorage and appear in the Admin dashboard on the same browser.</p>
+<form id="f" novalidate>
+<div id="err" class="err" role="alert" hidden></div>
+<div class="two"><label>Full name *<input name="name" autocomplete="name" required></label><label>Phone number *<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" required></label></div>
+<div class="two"><label>WhatsApp number<input name="wa" type="tel" inputmode="numeric" placeholder="Same as phone if blank"></label><label>Email address *<input name="email" type="email" autocomplete="email" required></label></div>
+<label>Service *<select name="svc" required></select></label>
+<div class="two"><label>Appointment date *<input name="date" type="date" required></label><label>Time slot *<select name="time" required></select></label></div>
+<label>Additional message<textarea name="msg" rows="3" maxlength="300"></textarea></label>
+<button class="btn" type="submit">Confirm Booking</button>
+</form>
+<div class="ok" id="ok" hidden>
+<h3>Booking received</h3><p>Thank you! We will confirm your appointment shortly. Save your booking ID:</p><div class="id" id="okid"></div><dl id="okd"></dl>
+<a class="btn" href="#booking" id="again">Book another</a> <a class="btn ghost" href="#admin">Open Admin</a></div>
+</div></div>
+
+<div id="v-admin" hidden><div class="wrap pg">
+<div id="login"><h2>Admin login</h2><p class="note"><b>Demo only, not secure.</b> This login runs in your browser and anyone can read it in the page source. Use: username <b>admin</b>, password <b>admin123</b>. Never use this method on a real site.</p>
+<form id="lf"><div id="lerr" class="err" role="alert" hidden>Wrong username or password.</div><label>Username<input name="u" autocomplete="username"></label><label>Password<input name="p" type="password" autocomplete="current-password"></label><button class="btn" type="submit">Log in</button></form></div>
+<div id="dash" hidden><div class="bar"><h2 style="margin:0">Appointments</h2><button class="btn ghost sm" id="out">Log out</button></div>
+<div class="stats" id="stats"></div><div id="list"></div></div>
+</div></div>
+</main>
+<footer>© LUXE BEAUTY STUDIO. A fictional salon for demo and learning purposes.</footer>
+
+<script>
+const S=[["Haircut",499,"45 min","Precision cut and finish, shaped to your face and routine."],["Hair Styling",799,"60 min","Blow-dry, curls or an updo for work, weddings or a night out."],["Hair Spa",999,"75 min","Deep-conditioning ritual with scalp massage to restore shine and softness."],["Hair Colour",1499,"120 min","Global colour, highlights or touch-ups with ammonia-free options."],["Facial",1199,"60 min","Cleansing, exfoliation and a hydrating mask for glowing skin."],["Bridal Makeup",4999,"150 min","Long-wear HD bridal look with a trial consultation and draping."],["Manicure",499,"40 min","Nail shaping, cuticle care, hand massage and polish."],["Pedicure",599,"50 min","Soak, scrub and massage with a fresh polish for tired feet."]];
+const T=["10:00 AM","11:00 AM","12:00 PM","01:00 PM","02:00 PM","03:00 PM","04:00 PM","05:00 PM","06:00 PM","07:00 PM"];
+const K="lbs_bookings",$=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr=n=>"₹"+n.toLocaleString("en-IN");
+const fd=d=>new Date(d+"T00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
+let mem=[],authed=false,pick="",filter="All";
+function load(){try{const r=localStorage.getItem(K);if(r)mem=JSON.parse(r)}catch(e){}return mem}
+function save(a){mem=a;try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}
+function today(){const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)}
+const digits=s=>{s=s.replace(/\D/g,"");return s.length===12&&s.startsWith("91")?s.slice(2):s};
+const card=(s,i)=>`<article class="card"><h3>${s[0]}</h3><p>${s[3]}</p><div class="meta"><b>${inr(s[1])}</b><span>${s[2]}</span></div><button class="btn" data-book="${i}">Book Now</button></article>`;
+$("feat").innerHTML=[0,2,4,5].map(i=>card(S[i],i)).join("");
+$("all").innerHTML=S.map(card).join("");
+const f=$("f");f.svc.innerHTML='<option value="">Choose a service</option>'+S.map((s,i)=>`<option value="${i}">${s[0]} – ${inr(s[1])}</option>`).join("");
+
+const views=["home","services","booking","admin"];
+function route(){let h=(location.hash||"#home").slice(1);if(!views.includes(h))h="home";
+views.forEach(v=>$("v-"+v).hidden=v!==h);$("nv").classList.remove("open");
+document.querySelectorAll("#nv a:not([data-go])").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+h));
+if(h==="booking")initBooking();if(h==="admin")renderAdmin();window.scrollTo(0,0)}
+addEventListener("hashchange",route);
+addEventListener("storage",()=>{if(!$("v-admin").hidden)renderAdmin()});
+$("mb").onclick=()=>$("nv").classList.toggle("open");
+document.addEventListener("click",e=>{
+const b=e.target.closest("[data-book]");if(b){pick=b.dataset.book;location.hash="#booking";if(!$("v-booking").hidden)initBooking()}
+const g=e.target.closest("[data-go]");if(g){e.preventDefault();const go=()=>$(g.dataset.go).scrollIntoView();if(location.hash&&location.hash!=="#home"){location.hash="#home";setTimeout(go,60)}else go();$("nv").classList.remove("open")}});
+
+function slots(){const d=f.date.value,taken=load().filter(b=>b.date===d).map(b=>b.time),now=new Date(),isT=d===today();
+f.time.innerHTML='<option value="">Choose a time</option>'+T.map((t,i)=>{const off=taken.includes(t)||(isT&&10+i<=now.getHours());return `<option value="${t}"${off?" disabled":""}>${t}${taken.includes(t)?" (booked)":off?" (passed)":""}</option>`}).join("")}
+function initBooking(){f.date.min=today();if(!f.date.value)f.date.value=today();if(pick!==""){f.svc.value=pick;pick=""}slots();$("err").hidden=true;f.hidden=false;$("ok").hidden=true}
+f.date.addEventListener("change",slots);
+$("again").onclick=e=>{e.preventDefault();f.reset();initBooking()};
+f.addEventListener("submit",e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f)),er=[];
+if(v.name.trim().length<2)er.push("Enter your full name.");
+if(!/^[6-9]\d{9}$/.test(digits(v.phone)))er.push("Enter a valid 10-digit Indian mobile number.");
+if(v.wa.trim()&&!/^[6-9]\d{9}$/.test(digits(v.wa)))er.push("WhatsApp number must be a valid 10-digit mobile number.");
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email))er.push("Enter a valid email address.");
+if(v.svc==="")er.push("Choose a service.");
+if(!v.date||v.date<today())er.push("Choose today or a future date.");
+if(!v.time)er.push("Choose an available time slot.");
+else if(load().some(b=>b.date===v.date&&b.time===v.time)){er.push("That slot was just taken. Please pick another.");slots()}
+const box=$("err");if(er.length){box.innerHTML="<ul>"+er.map(x=>"<li>"+x+"</li>").join("")+"</ul>";box.hidden=false;box.scrollIntoView({block:"center"});return}
+const s=S[+v.svc],id="LBS-"+Date.now().toString(36).toUpperCase().slice(-5)+Math.random().toString(36).slice(2,5).toUpperCase();
+const bk={id,name:v.name.trim(),phone:digits(v.phone),wa:digits(v.wa||v.phone),email:v.email.trim(),service:s[0],price:s[1],date:v.date,time:v.time,msg:v.msg.trim(),status:"Pending",created:Date.now()};
+save([bk,...load()]);f.reset();f.hidden=true;$("okid").textContent=id;
+$("okd").innerHTML=[["Name",bk.name],["Service",s[0]+" ("+inr(s[1])+")"],["Date",fd(bk.date)],["Time",bk.time],["Status","Pending"]].map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("");
+$("ok").hidden=false;$("ok").scrollIntoView({block:"start"})});
+
+$("lf").addEventListener("submit",e=>{e.preventDefault();const d=new FormData(e.target);
+if(d.get("u")==="admin"&&d.get("p")==="admin123"){authed=true;try{sessionStorage.setItem("lbs_admin","1")}catch(x){}e.target.reset();$("lerr").hidden=true;renderAdmin()}else $("lerr").hidden=false});
+$("out").onclick=()=>{authed=false;try{sessionStorage.removeItem("lbs_admin")}catch(x){}renderAdmin()};
+function renderAdmin(){try{authed=authed||sessionStorage.getItem("lbs_admin")==="1"}catch(x){}
+$("login").hidden=authed;$("dash").hidden=!authed;if(!authed)return;
+const all=load(),c=s=>all.filter(b=>b.status===s).length;
+$("stats").innerHTML=[["All","Total bookings",all.length],["Pending","Pending",c("Pending")],["Confirmed","Confirmed",c("Confirmed")],["Completed","Completed",c("Completed")]].map(x=>`<button class="stat${filter===x[0]?" on":""}" data-f="${x[0]}"><b>${x[2]}</b><span>${x[1]}</span></button>`).join("");
+const rows=all.filter(b=>filter==="All"||b.status===filter);
+$("list").innerHTML=rows.length?rows.map(b=>`<div class="bk"><div><span class="id">${esc(b.id)}</span><h4>${esc(b.name)}</h4><small>${esc(b.email)}</small>${b.msg?`<small>“${esc(b.msg)}”</small>`:""}</div><div><b>${esc(b.service)}</b> · ${inr(b.price)}<small>${fd(b.date)}, ${esc(b.time)}</small><small>Phone <a href="tel:${esc(b.phone)}">${esc(b.phone)}</a> · <a href="https://wa.me/91${esc(b.wa)}" target="_blank" rel="noopener">WhatsApp</a></small></div><div class="act"><select data-st="${esc(b.id)}" aria-label="Status">${["Pending","Confirmed","Completed"].map(s=>`<option${s===b.status?" selected":""}>${s}</option>`).join("")}</select><button class="btn red sm" data-del="${esc(b.id)}">Delete</button></div></div>`).join(""):`<p class="lead">No bookings here yet. Make one from the Book Now page and it will show up instantly.</p>`}
+$("v-admin").addEventListener("click",e=>{const t=e.target.closest("[data-f]");if(t){filter=t.dataset.f;renderAdmin()}
+const d=e.target.closest("[data-del]");if(d){if(d.dataset.arm){save(load().filter(b=>b.id!==d.dataset.del));renderAdmin()}else{d.dataset.arm=1;d.textContent="Tap again to delete";setTimeout(()=>{d.textContent="Delete";delete d.dataset.arm},3000)}}});
+$("v-admin").addEventListener("change",e=>{const s=e.target.closest("[data-st]");if(s){save(load().map(b=>b.id===s.dataset.st?{...b,status:s.value}:b));renderAdmin()}});
+route();
+</script>
+</body>
+</html>
